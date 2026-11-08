@@ -1,0 +1,18 @@
+# Local project management and conversation data
+/.project-control/
+/AI/
+/management/
+/project-control.yaml
+/desktop.ini
+/AGENTS.md
+# Generated artifacts, local documentation, environments and test installs
+/product/builds/
+/product/releases/
+/product/runtime/
+/product/environment/
+/product/operations/
+/product/test_installation/
+/product/documentation/
+__pycache__/
+*.log
+*.bak

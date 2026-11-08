@@ -1,0 +1,12 @@
+ALTGR FIX 0.2.0
+
+This package contains a compiled AutoHotkey v2 script.
+The complete ALTGR FIX script is installed in the source directory.
+AutoHotkey runtime version: 2.0.19 (64-bit).
+AutoHotkey source code for this runtime:
+https://github.com/AutoHotkey/AutoHotkey/tree/v2.0.19
+https://github.com/AutoHotkey/AutoHotkey/archive/refs/tags/v2.0.19.zip
+AutoHotkey license: see AutoHotkey-LICENSE.txt.
+
+Scope: only AltGr (physical right Alt) + left mouse button over ChatGPT.exe.
+Ordinary Ctrl + click is not blocked.
