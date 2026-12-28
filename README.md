@@ -14,7 +14,7 @@ ALTGR FIX ignoruje lewy klik tylko wtedy, gdy **fizycznie wciśnięty jest prawy
 
 ## Pobieranie i instalacja
 
-1. Otwórz [najnowsze wydanie](https://github.com/Artllex/altgr-fix/releases/latest).
+1. Otwórz [najnowsze wydanie](https://github.com/artllex/altgr-fix/releases/latest).
 2. Pobierz `ALTGR-FIX-Setup-0.2.0.exe` i uruchom instalator.
 3. Wybierz opcjonalny autostart i uruchom ALTGR FIX po instalacji.
 
